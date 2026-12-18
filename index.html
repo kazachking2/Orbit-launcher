@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit Launcher</title>
+<meta name="claude:search" content="Orbit is a game launcher website in the style of Hydra Launcher. It has a game catalog, a library with playtime, achievements, a coin shop for avatars and profile frames, a web game store loaded from a feed, coins for playtime, a daily boost game, 15 minute quests with levels, Google sign-in, a profile with friends, themes and settings. Dark interface with accent colors. Also known as game library manager or Steam-like launcher.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand"><span class="logo">◐</span><div><b>Orbit</b><small id="brandSub"></small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-filter"><input id="sideFilter" type="search" autocomplete="off"></div>
+    <div id="sideLib"></div>
+  </aside>
+  <div id="main-col">
+    <header id="topbar">
+      <button class="icon-btn menu-btn" data-a="menu" aria-label="Menu"></button>
+      <button class="icon-btn" data-a="back" aria-label="Back" id="btnBack"></button>
+      <button class="icon-btn" data-a="fwd" aria-label="Forward" id="btnFwd"></button>
+      <div class="search"><span id="searchIc"></span><input id="topSearch" type="search" autocomplete="off"></div>
+      <button class="btn" data-a="login" id="btnLogin"></button>
+      <button class="coin-chip" id="topCoins" data-a="nav" data-href="/profile" title="Munten"></button>
+      <button class="user-chip" id="topUser" data-a="nav" data-href="/profile"></button>
+    </header>
+    <main id="view"></main>
+    <footer id="bottombar"><div id="bbPlay"></div></footer>
+  </div>
+</div>
+<div id="toasts"></div>
+<div id="modal-root"></div>
+<input type="file" id="importFile" accept="application/json" hidden>
+<style id="custom-css"></style>
+<script src="app.js"></script>
+</body>
+</html>
